@@ -1,7 +1,17 @@
+import AnimatedBackground from "./animated_bg";
+
 export default function Home() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-center py-32 px-16 bg-white dark:bg-black sm:items-center">
+    <div
+      id="body"
+      className="flex min-h-screen items-center justify-center font-sans bg-white dark:bg-black"
+    >
+      <AnimatedBackground
+        className="absolute top-0 bottom-0 left-0 right-0 w-full h-full z-0 opacity-40 dark:opacity-30"
+        gridCellSize={30}
+        drawGrid
+      />
+      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-center py-32 px-16 sm:items-center z-1">
         <h1 className="text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50 text-center">
           As it stands, this is all there is.
         </h1>
